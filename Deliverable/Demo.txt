@@ -1,0 +1,31 @@
+Following a tutorial for how to use Scrapy for web crawling, I created a spider dedicated to crawl around Concordia webpages while prioritizing those that have jmsb in their url 
+as I think it might be give more relevant results for the kNN part of the project. This is done by implementing a Heap-based priority queue that accumulates links as the spider
+crawls throught the webpage html. All of this defined in the concordia.py spider. This also included robots.txt standards that are defined in the middlewares.py and settings.py files
+
+The pipelines.py defines the steps of done from the start of crawling until we obtain all the compressed results and create the inverted index for the corpus. It processes each document 
+crawled, applying tokenization to textual data and compression technique such as no numbers and casefolding and accumulate the results in a temporary in memory index so that we dont need to keep 
+a copy of the webpage for every crawled page. At the end fo the crawling, we apply the compression configuration for top 30 stop words and Porter Stemmer and save the inverted index as 
+jmsb-index.json so we can refer to the corpus for later stages of the project. The data in the index is in the format of term(document_frequency) and posting_list(docID, term_frequency) 
+
+Using the jmsb-index.json, we queried certain terms so that it creates a collection of documents associated with the queried term.
+It also create the My-collection that will be used unlabelled data to be classified in kNN, duplicate data is only counted once. 
+I copy-paste the textual part of each section in the Concordia-Sustainability-Action-Plan into seed documents that would be used as label documents for the training dataset in kNN.
+Both My-collection and seed documents are vectorized using DictVectorizer and TfidfTransformer to transform them into vectors with their term frequency and inverse document frequency.
+Applying kNN based on what k value, we classify each unlabelled document from My-collection into the vector space of containing the labelled seed document. 
+Classification is determine based on the tf/idf weights and cosine distance. 
+For k <= 5, kNN act as a nearest prototype classification. 
+For k > 5, a booster phase of pseudo labelled is used (from the accumulated classification results from k = 5) so that we can use for k = 10.
+This is to combat the 1 seed per class restriction initially.
+For k = 20, we would need more potential seed documents for every class to keep it balanced so increasing the crawling size is necessary.
+
+Results of different 
+Crawled pages   # documents in My-collection
+50              17
+100             31
+20              49
+300             68
+
+k=1 to k=5 produces the same results because of the 1 seed per class restriction from kNN
+k=6 to k=10 have different results per k which is expected, highlighting the distance weight voting rather than nearest prototype classification
+tf/idf is unnormalized dot product of the vectors while cosine distance is the normalizes vectors
+higher scores and lower distances indicate stronger matches under their respective measures

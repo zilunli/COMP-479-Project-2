@@ -1,0 +1,434 @@
+{
+  "2": {
+    "food": {
+      "tfidf_score": [
+        "42",
+        "22",
+        "41",
+        "8",
+        "20"
+      ],
+      "cosine_distance": [
+        "42",
+        "41",
+        "8",
+        "22",
+        "20"
+      ],
+      "scores": {
+        "42": {
+          "tfidf_score": 1143.5461278301455,
+          "cosine_distance": 0.8549397797741939
+        },
+        "22": {
+          "tfidf_score": 498.7430337642006,
+          "cosine_distance": 0.8961313764674076
+        },
+        "41": {
+          "tfidf_score": 281.272310979372,
+          "cosine_distance": 0.8552603937658139
+        },
+        "8": {
+          "tfidf_score": 170.25420540079972,
+          "cosine_distance": 0.8788464036708804
+        },
+        "20": {
+          "tfidf_score": 123.55251745453376,
+          "cosine_distance": 0.9190422985510931
+        }
+      }
+    },
+    "waste": {
+      "tfidf_score": [
+        "2"
+      ],
+      "cosine_distance": [
+        "2"
+      ],
+      "scores": {
+        "2": {
+          "tfidf_score": 626.5701394272419,
+          "cosine_distance": 0.7972514031997369
+        }
+      }
+    },
+    "climate": {
+      "tfidf_score": [
+        "38",
+        "36",
+        "19",
+        "35",
+        "9"
+      ],
+      "cosine_distance": [
+        "35",
+        "19",
+        "38",
+        "36",
+        "9"
+      ],
+      "scores": {
+        "38": {
+          "tfidf_score": 480.9693240685669,
+          "cosine_distance": 0.91178100550803
+        },
+        "36": {
+          "tfidf_score": 338.94114630279114,
+          "cosine_distance": 0.9362586414129527
+        },
+        "19": {
+          "tfidf_score": 274.31099668988037,
+          "cosine_distance": 0.9026812408506446
+        },
+        "35": {
+          "tfidf_score": 218.48387766320081,
+          "cosine_distance": 0.8699725710316011
+        },
+        "9": {
+          "tfidf_score": 85.67168242457622,
+          "cosine_distance": 0.9671482388386988
+        }
+      }
+    },
+    "procurement": {
+      "tfidf_score": [
+        "29",
+        "15"
+      ],
+      "cosine_distance": [
+        "29",
+        "15"
+      ],
+      "scores": {
+        "29": {
+          "tfidf_score": 1651.505422197501,
+          "cosine_distance": 0.8029960446032293
+        },
+        "15": {
+          "tfidf_score": 173.69938517969018,
+          "cosine_distance": 0.8720483810511079
+        }
+      }
+    },
+    "biodiversity": {
+      "tfidf_score": [
+        "6",
+        "27",
+        "7",
+        "10"
+      ],
+      "cosine_distance": [
+        "6",
+        "7",
+        "27",
+        "10"
+      ],
+      "scores": {
+        "6": {
+          "tfidf_score": 383.80155238996593,
+          "cosine_distance": 0.7969886853885253
+        },
+        "27": {
+          "tfidf_score": 201.7225882455162,
+          "cosine_distance": 0.913784767030173
+        },
+        "7": {
+          "tfidf_score": 164.38760639516593,
+          "cosine_distance": 0.8999678035178693
+        },
+        "10": {
+          "tfidf_score": 150.50023507382033,
+          "cosine_distance": 0.9241380733630498
+        }
+      }
+    }
+  },
+  "5": {
+    "food": {
+      "tfidf_score": [
+        "42",
+        "22",
+        "41",
+        "8",
+        "20"
+      ],
+      "cosine_distance": [
+        "42",
+        "41",
+        "8",
+        "22",
+        "20"
+      ],
+      "scores": {
+        "42": {
+          "tfidf_score": 1143.5461278301455,
+          "cosine_distance": 0.8549397797741939
+        },
+        "22": {
+          "tfidf_score": 498.7430337642006,
+          "cosine_distance": 0.8961313764674076
+        },
+        "41": {
+          "tfidf_score": 281.272310979372,
+          "cosine_distance": 0.8552603937658139
+        },
+        "8": {
+          "tfidf_score": 170.25420540079972,
+          "cosine_distance": 0.8788464036708804
+        },
+        "20": {
+          "tfidf_score": 123.55251745453376,
+          "cosine_distance": 0.9190422985510931
+        }
+      }
+    },
+    "waste": {
+      "tfidf_score": [
+        "2"
+      ],
+      "cosine_distance": [
+        "2"
+      ],
+      "scores": {
+        "2": {
+          "tfidf_score": 626.5701394272419,
+          "cosine_distance": 0.7972514031997369
+        }
+      }
+    },
+    "climate": {
+      "tfidf_score": [
+        "38",
+        "36",
+        "19",
+        "35",
+        "9"
+      ],
+      "cosine_distance": [
+        "35",
+        "19",
+        "38",
+        "36",
+        "9"
+      ],
+      "scores": {
+        "38": {
+          "tfidf_score": 480.9693240685669,
+          "cosine_distance": 0.91178100550803
+        },
+        "36": {
+          "tfidf_score": 338.94114630279114,
+          "cosine_distance": 0.9362586414129527
+        },
+        "19": {
+          "tfidf_score": 274.31099668988037,
+          "cosine_distance": 0.9026812408506446
+        },
+        "35": {
+          "tfidf_score": 218.48387766320081,
+          "cosine_distance": 0.8699725710316011
+        },
+        "9": {
+          "tfidf_score": 85.67168242457622,
+          "cosine_distance": 0.9671482388386988
+        }
+      }
+    },
+    "procurement": {
+      "tfidf_score": [
+        "29",
+        "15"
+      ],
+      "cosine_distance": [
+        "29",
+        "15"
+      ],
+      "scores": {
+        "29": {
+          "tfidf_score": 1651.505422197501,
+          "cosine_distance": 0.8029960446032293
+        },
+        "15": {
+          "tfidf_score": 173.69938517969018,
+          "cosine_distance": 0.8720483810511079
+        }
+      }
+    },
+    "biodiversity": {
+      "tfidf_score": [
+        "6",
+        "27",
+        "7",
+        "10"
+      ],
+      "cosine_distance": [
+        "6",
+        "7",
+        "27",
+        "10"
+      ],
+      "scores": {
+        "6": {
+          "tfidf_score": 383.80155238996593,
+          "cosine_distance": 0.7969886853885253
+        },
+        "27": {
+          "tfidf_score": 201.7225882455162,
+          "cosine_distance": 0.913784767030173
+        },
+        "7": {
+          "tfidf_score": 164.38760639516593,
+          "cosine_distance": 0.8999678035178693
+        },
+        "10": {
+          "tfidf_score": 150.50023507382033,
+          "cosine_distance": 0.9241380733630498
+        }
+      }
+    }
+  },
+  "10": {
+    "food": {
+      "tfidf_score": [
+        "42",
+        "41",
+        "36",
+        "8",
+        "20",
+        "7"
+      ],
+      "cosine_distance": [
+        "42",
+        "41",
+        "8",
+        "20",
+        "7",
+        "36"
+      ],
+      "scores": {
+        "42": {
+          "tfidf_score": 1143.5461278301455,
+          "cosine_distance": 0.8549397797741939
+        },
+        "41": {
+          "tfidf_score": 281.272310979372,
+          "cosine_distance": 0.8552603937658139
+        },
+        "36": {
+          "tfidf_score": 213.08466137378232,
+          "cosine_distance": 0.9377538774277001
+        },
+        "8": {
+          "tfidf_score": 170.25420540079972,
+          "cosine_distance": 0.8788464036708804
+        },
+        "20": {
+          "tfidf_score": 123.55251745453376,
+          "cosine_distance": 0.9190422985510931
+        },
+        "7": {
+          "tfidf_score": 114.3356893795911,
+          "cosine_distance": 0.9377362851790415
+        }
+      }
+    },
+    "waste": {
+      "tfidf_score": [
+        "29",
+        "2",
+        "22",
+        "19",
+        "35"
+      ],
+      "cosine_distance": [
+        "2",
+        "29",
+        "22",
+        "19",
+        "35"
+      ],
+      "scores": {
+        "29": {
+          "tfidf_score": 855.4689288487351,
+          "cosine_distance": 0.8294954259567756
+        },
+        "2": {
+          "tfidf_score": 626.5701394272419,
+          "cosine_distance": 0.7972514031997369
+        },
+        "22": {
+          "tfidf_score": 384.02341750186713,
+          "cosine_distance": 0.89829087083421
+        },
+        "19": {
+          "tfidf_score": 134.21545485970844,
+          "cosine_distance": 0.9059381189933029
+        },
+        "35": {
+          "tfidf_score": 78.56865515705587,
+          "cosine_distance": 0.9076317561377476
+        }
+      }
+    },
+    "climate": {
+      "tfidf_score": [
+        "10",
+        "9"
+      ],
+      "cosine_distance": [
+        "10",
+        "9"
+      ],
+      "scores": {
+        "10": {
+          "tfidf_score": 179.2765900512159,
+          "cosine_distance": 0.9479369435657463
+        },
+        "9": {
+          "tfidf_score": 85.67168242457622,
+          "cosine_distance": 0.9671482388386988
+        }
+      }
+    },
+    "procurement": {
+      "tfidf_score": [
+        "15"
+      ],
+      "cosine_distance": [
+        "15"
+      ],
+      "scores": {
+        "15": {
+          "tfidf_score": 173.69938517969018,
+          "cosine_distance": 0.8720483810511079
+        }
+      }
+    },
+    "biodiversity": {
+      "tfidf_score": [
+        "6",
+        "27",
+        "38"
+      ],
+      "cosine_distance": [
+        "6",
+        "27",
+        "38"
+      ],
+      "scores": {
+        "6": {
+          "tfidf_score": 383.80155238996593,
+          "cosine_distance": 0.7969886853885253
+        },
+        "27": {
+          "tfidf_score": 201.7225882455162,
+          "cosine_distance": 0.913784767030173
+        },
+        "38": {
+          "tfidf_score": 128.12034810160017,
+          "cosine_distance": 0.9592109634079113
+        }
+      }
+    }
+  }
+}

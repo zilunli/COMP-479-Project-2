@@ -1,0 +1,99 @@
+{
+  "k": 2,
+  "metric": "cosine",
+  "weights": "distance",
+  "training_samples": 5,
+  "class_counts": {
+    "food": 5,
+    "waste": 1,
+    "climate": 5,
+    "procurement": 2,
+    "biodiversity": 4
+  },
+  "pseudo_labels": {},
+  "predictions": {
+    "2": "waste",
+    "6": "biodiversity",
+    "7": "biodiversity",
+    "8": "food",
+    "9": "climate",
+    "10": "biodiversity",
+    "15": "procurement",
+    "19": "climate",
+    "20": "food",
+    "22": "food",
+    "27": "biodiversity",
+    "29": "procurement",
+    "35": "climate",
+    "36": "climate",
+    "38": "climate",
+    "41": "food",
+    "42": "food"
+  },
+  "closest_documents": {
+    "food": [
+      {
+        "doc_id": "42",
+        "url": "https://www.concordia.ca/jmsb/services/associations.html",
+        "tfidf_score": 1143.5461278301455,
+        "cosine_distance": 0.8549397797741939
+      },
+      {
+        "doc_id": "41",
+        "url": "https://www.concordia.ca/jmsb/career.html",
+        "tfidf_score": 281.272310979372,
+        "cosine_distance": 0.8552603937658139
+      }
+    ],
+    "waste": [
+      {
+        "doc_id": "2",
+        "url": "https://www.concordia.ca/jmsb/about/aacsb-accreditation.html",
+        "tfidf_score": 626.5701394272419,
+        "cosine_distance": 0.7972514031997369
+      }
+    ],
+    "climate": [
+      {
+        "doc_id": "35",
+        "url": "https://www.concordia.ca/jmsb/research/centres.html",
+        "tfidf_score": 218.48387766320081,
+        "cosine_distance": 0.8699725710316011
+      },
+      {
+        "doc_id": "19",
+        "url": "https://www.concordia.ca/jmsb/executive-education.html",
+        "tfidf_score": 274.31099668988037,
+        "cosine_distance": 0.9026812408506446
+      }
+    ],
+    "procurement": [
+      {
+        "doc_id": "29",
+        "url": "https://www.concordia.ca/jmsb/programs/graduate/master-supply-chain-management.html",
+        "tfidf_score": 1651.505422197501,
+        "cosine_distance": 0.8029960446032293
+      },
+      {
+        "doc_id": "15",
+        "url": "https://www.concordia.ca/jmsb/programs/undergraduate/sustainable-investing-practicum.html",
+        "tfidf_score": 173.69938517969018,
+        "cosine_distance": 0.8720483810511079
+      }
+    ],
+    "biodiversity": [
+      {
+        "doc_id": "6",
+        "url": "https://www.concordia.ca/jmsb/about/mission.html",
+        "tfidf_score": 383.80155238996593,
+        "cosine_distance": 0.7969886853885253
+      },
+      {
+        "doc_id": "7",
+        "url": "https://www.concordia.ca/jmsb/career/employers.html",
+        "tfidf_score": 164.38760639516593,
+        "cosine_distance": 0.8999678035178693
+      }
+    ]
+  }
+}

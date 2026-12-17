@@ -1,0 +1,143 @@
+{
+  "count": 17,
+  "documents": [
+    {
+      "doc_id": "2",
+      "title": "Accreditations and memberships | John Molson School of Business - Concordia University",
+      "url": "https://www.concordia.ca/jmsb/about/aacsb-accreditation.html",
+      "queries": [
+        "sustainability"
+      ]
+    },
+    {
+      "doc_id": "6",
+      "title": "Mission and strategic plan | John Molson School of Business - Concordia University",
+      "url": "https://www.concordia.ca/jmsb/about/mission.html",
+      "queries": [
+        "sustainability"
+      ]
+    },
+    {
+      "doc_id": "7",
+      "title": "Employers & recruiters | Career Management Services (CMS) - Concordia University",
+      "url": "https://www.concordia.ca/jmsb/career/employers.html",
+      "queries": [
+        "sustainability"
+      ]
+    },
+    {
+      "doc_id": "8",
+      "title": "Job opportunities | John Molson School of Business - Concordia University",
+      "url": "https://www.concordia.ca/jmsb/about/jobs.html",
+      "queries": [
+        "sustainability"
+      ]
+    },
+    {
+      "doc_id": "9",
+      "title": "25TH Anniversary of the John Molson School of Business | 25TH Anniversary - Concordia University",
+      "url": "https://www.concordia.ca/jmsb/about/25th-anniversary.html",
+      "queries": [
+        "sustainability"
+      ]
+    },
+    {
+      "doc_id": "10",
+      "title": "Undergraduate | John Molson School of Business - Concordia University",
+      "url": "https://www.concordia.ca/jmsb/programs/undergraduate.html",
+      "queries": [
+        "sustainability"
+      ]
+    },
+    {
+      "doc_id": "15",
+      "title": "Manulife Sustainable Investing Practicum | John Molson School of Business - Concordia University",
+      "url": "https://www.concordia.ca/jmsb/programs/undergraduate/sustainable-investing-practicum.html",
+      "queries": [
+        "sustainability"
+      ]
+    },
+    {
+      "doc_id": "19",
+      "title": "John Molson Executive Centre - Concordia University",
+      "url": "https://www.concordia.ca/jmsb/executive-education.html",
+      "queries": [
+        "sustainability"
+      ]
+    },
+    {
+      "doc_id": "20",
+      "title": "Programs | John Molson Executive Centre - Concordia University",
+      "url": "https://www.concordia.ca/jmsb/executive-education/programs.html",
+      "queries": [
+        "sustainability"
+      ]
+    },
+    {
+      "doc_id": "22",
+      "title": "Purpose-Centred Professional Coaching | John Molson Executive Centre - Concordia University",
+      "url": "https://www.concordia.ca/jmsb/executive-education/programs/coaching.html",
+      "queries": [
+        "sustainability"
+      ]
+    },
+    {
+      "doc_id": "27",
+      "title": "Master of Science in Management (MSc): Program Overview | John Molson School of Business - Concordia University",
+      "url": "https://www.concordia.ca/jmsb/programs/graduate/msc-management.html",
+      "queries": [
+        "sustainability",
+        "climate"
+      ]
+    },
+    {
+      "doc_id": "29",
+      "title": "Master of Supply Chain Management (MSCM) | John Molson School of Business - Concordia University",
+      "url": "https://www.concordia.ca/jmsb/programs/graduate/master-supply-chain-management.html",
+      "queries": [
+        "sustainability"
+      ]
+    },
+    {
+      "doc_id": "35",
+      "title": "Research centres | John Molson School of Business - Concordia University",
+      "url": "https://www.concordia.ca/jmsb/research/centres.html",
+      "queries": [
+        "climate"
+      ]
+    },
+    {
+      "doc_id": "36",
+      "title": "Chairs and professorships | John Molson School of Business - Concordia University",
+      "url": "https://www.concordia.ca/jmsb/research/chairs.html",
+      "queries": [
+        "sustainability"
+      ]
+    },
+    {
+      "doc_id": "38",
+      "title": "John Molson Perspectives - Concordia University",
+      "url": "https://www.concordia.ca/jmsb/perspectives.html",
+      "queries": [
+        "sustainability",
+        "climate"
+      ]
+    },
+    {
+      "doc_id": "41",
+      "title": "Career Management Services (CMS) - Concordia University",
+      "url": "https://www.concordia.ca/jmsb/career.html",
+      "queries": [
+        "sustainability"
+      ]
+    },
+    {
+      "doc_id": "42",
+      "title": "Student associations & committees | John Molson School of Business - Concordia University",
+      "url": "https://www.concordia.ca/jmsb/services/associations.html",
+      "queries": [
+        "sustainability"
+      ]
+    }
+  ]
+}
